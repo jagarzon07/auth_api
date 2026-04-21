@@ -17,8 +17,10 @@ Sistema de autenticación robusto con JWT, refresh tokens y soporte para Nginx `
 
 ## 📋 Requisitos
 
-- Node.js >= 18
-- npm o yarn
+- **Node.js 12.22.12** (compatible con 12.x)
+- npm >= 6.x
+
+⚠️ **Nota**: Este proyecto está configurado específicamente para Node.js 12.22.12. Ver [NODE12_COMPATIBILITY.md](NODE12_COMPATIBILITY.md) para más detalles.
 
 ## 🔧 Instalación
 

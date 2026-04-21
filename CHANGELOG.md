@@ -1,5 +1,35 @@
 # Changelog
 
+## [2.1.0] - 2026-04-20
+
+### 🔄 Compatibilidad con Node.js 12.22.12
+
+#### Cambios Principales
+- ⬇️ **BREAKING**: Downgrade de dependencias para compatibilidad con Node.js 12.22.12
+- ✅ NestJS: v10.x → **v8.4.7**
+- ✅ TypeScript: v5.3.x → **v4.7.4**
+- ✅ TypeScript target: ES2021 → **ES2019**
+- ✅ Dockerfile actualizado a `node:12-alpine`
+
+#### Archivos Modificados
+- `package.json` - Todas las dependencias ajustadas + engines field
+- `tsconfig.json` - Target actualizado a ES2019
+- `Dockerfile` - Base image cambiada a node:12-alpine
+- `EC2_DEPLOYMENT.md` - Instrucciones para Node.js 12
+- `README.md` - Requisitos actualizados
+
+#### Nuevos Archivos
+- `NODE12_COMPATIBILITY.md` - Documentación completa de compatibilidad
+- `MIGRATION_TO_NODE12.md` - Guía de migración y resumen
+
+#### Funcionalidades
+- ✅ Todas las funcionalidades siguen operativas
+- ✅ Autenticación JWT funcionando
+- ✅ Base de datos H2 compatible
+- ✅ Sin cambios en la API
+
+---
+
 ## [2.0.0] - 2026-04-20
 
 ### 🔒 Seguridad - BREAKING CHANGES
